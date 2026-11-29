@@ -1,0 +1,2 @@
+python run_experiments.py
+streamlit run app_demo.py
